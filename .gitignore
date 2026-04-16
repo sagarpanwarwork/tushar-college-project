@@ -6,3 +6,5 @@ client/node_modules/*
 .env.test
 .env.production
 .env.development
+server/dist/*
+client/dist/*
