@@ -1,0 +1,8 @@
+server/node_modules/*
+client/node_modules/*
+.env
+.env.local
+.env.example
+.env.test
+.env.production
+.env.development
